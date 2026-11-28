@@ -2,6 +2,12 @@
 <h1 align="center">Karolina Savincova</h1>
 <h3 align="center">Full-Stack Developer</h3>
 
+<h2 align="left">Active Repositories</h2>
+
+- [Portfolio](https://github.com/karolina-savincova/portfolio) - Personal website.
+- [Markdown Converter](https://github.com/karolina-savincova/markdown-converter) - Converts Markdown files into HTML.
+</br>
+
 <h2 align="left">Archived Repositories</h2>
 <h4>React</h4>
 
