@@ -6,6 +6,7 @@
 
 - [Portfolio](https://github.com/karolina-savincova/portfolio) - Personal website.
 - [Markdown Converter](https://github.com/karolina-savincova/markdown-converter) - Converts Markdown files into HTML.
+- [API Catalog](https://github.com/karolina-savincova/api-catalog) - An API catalog built with React for displaying OpenAPI specifications.
 </br>
 
 <h2 align="left">Archived Repositories</h2>
